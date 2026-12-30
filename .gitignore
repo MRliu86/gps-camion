@@ -1,0 +1,20 @@
+# Chiavi e firme: mai nel repository
+*.keystore
+*.jks
+*.idsig
+keystore.properties
+local.properties
+.env
+.env.*
+
+# Build
+build/
+*.apk
+*.aab
+*.dex
+car-libs/
+
+# Sistema / editor
+.DS_Store
+.idea/
+*.iml

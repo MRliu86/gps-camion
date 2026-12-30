@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guida GPS Camion — Chiavi TomTom e Google Places, Android Auto</title>
+<meta name="description" content="Guida passo-passo GPS Camion: chiave TomTom gratuita per traffico e percorso camion, chiave Google Places per foto e recensioni soste, installazione e Android Auto.">
+<link rel="icon" href="icon.png">
+<style>
+:root{--bg:#04101f;--bg2:#0a1f3a;--card:rgba(255,255,255,.06);--line:rgba(255,255,255,.12);--txt:#f2f6fb;--mut:#a9bccd;--amber:#ffb703}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:linear-gradient(180deg,var(--bg),var(--bg2));color:var(--txt);line-height:1.65}
+.wrap{max-width:820px;margin:0 auto;padding:48px 20px 64px}
+h1{font-size:clamp(1.8rem,5vw,2.6rem);margin-bottom:14px}
+h2{font-size:1.35rem;margin:34px 0 10px;color:var(--amber)}
+h3{font-size:1.1rem;margin:22px 0 8px}
+p{color:#dbe6f2;margin:8px 0}.step{margin-left:18px}
+.box{border:1px solid var(--line);background:var(--card);border-radius:16px;padding:16px 18px}
+code{background:rgba(255,255,255,.09);padding:2px 7px;border-radius:7px;word-break:break-all}
+a{color:#7fd4f7}footer{margin-top:44px;color:var(--mut);font-size:.92rem;border-top:1px solid var(--line);padding-top:18px}
+</style></head><body><div class="wrap">
+<h1>Guida GPS Camion passo-passo</h1>
+<p>Guida per utenti non tecnici: chiave TomTom gratuita, chiave Google</p>
+<p>Places facoltativa, installazione e Android Auto.</p>
+<p class="box"><strong>Regola d&#x27;oro per le chiavi API:</strong> una chiave è come una password.</p>
+<p class="box">Non inviarla in chat, non pubblicarla, non metterla in screenshot.</p>
+<p class="box">Inseriscila solo dentro GPS Camion sul tuo telefono. Se la condividi</p>
+<p class="box">per sbaglio, cancellala dal sito del fornitore e creane una nuova.</p>
+<h2>1. Chiave TomTom gratuita (percorso camion + traffico)</h2>
+<p>Serve per: percorso calcolato per camion, strade colorate in base al</p>
+<p>traffico, avvisi di incidenti, code, lavori e chiusure.</p>
+<h3>Ottenere la chiave</h3>
+<p class="step">1. Apri <strong><a href="https://my.tomtom.com</strong>">https://my.tomtom.com</strong></a> dal telefono o dal computer.</p>
+<p class="step">2. Registrati gratis con la tua email e crea una password; conferma</p>
+<p>   l&#x27;email se TomTom lo chiede. <strong>Non serve carta di credito.</strong></p>
+<p class="step">3. Una volta dentro, nel menu a sinistra apri <strong>Keys</strong>, poi</p>
+<p>   <strong>API &amp; SDK Keys</strong>.</p>
+<p class="step">4. Cerca <strong>My first API key</strong>: per i nuovi account gratuiti TomTom la</p>
+<p>   crea già. Se c&#x27;è, copiala con il pulsante di copia.</p>
+<p class="step">5. Se non c&#x27;è, premi <strong>Create Key</strong>, chiamala <code>GPS Camion</code>, seleziona i</p>
+<p>   prodotti <strong>Routing</strong> e <strong>Traffic</strong>, poi premi <strong>Create</strong> e copia la</p>
+<p>   chiave.</p>
+<p class="step">6. Non incollarla in chat o in messaggi: tienila negli appunti solo il</p>
+<p>   tempo di metterla nell&#x27;app.</p>
+<h3>Inserirla in GPS Camion</h3>
+<p class="step">1. Apri GPS Camion e tocca l&#x27;ingranaggio <strong>Impostazioni ⚙️</strong>.</p>
+<p class="step">2. Nella sezione <strong>Codice API navigazione</strong> scegli</p>
+<p>   <strong>TomTom — truck routing + traffico</strong>.</p>
+<p class="step">3. Incolla la chiave nel campo <strong>Codice / chiave API</strong>.</p>
+<p class="step">4. Lascia attiva la casella **Usa traffico quando il fornitore lo</p>
+<p>   supporta**.</p>
+<p class="step">5. Premi <strong>Salva codice API</strong>.</p>
+<p class="step">6. Premi <strong>Verifica impostazione API</strong>: deve dirti che percorso camion</p>
+<p>   e tile traffico rispondono. Se segnala chiave non valida o prodotto</p>
+<p>   Traffic non abilitato, ricontrolla di aver copiato tutta la chiave e</p>
+<p>   che Routing e Traffic siano attivi sulla chiave.</p>
+<p class="step">7. Torna alla mappa, calcola un percorso: il traffico colorato si</p>
+<p>   accende da solo; il pulsante 🚦 lo accende e spegne a mano.</p>
+<h3>Costi e limiti gratuiti</h3>
+<p>Al 30 dicembre 2026 la pagina prezzi ufficiale TomTom</p>
+<p>(<a href="https://docs.tomtom.com/pricing">https://docs.tomtom.com/pricing</a>) indica richieste gratuite ogni mese</p>
+<p>per API, senza carta di credito, tra cui <strong>20.000 richieste Routing</strong></p>
+<p>e <strong>200.000 tile traffico</strong> (flusso e incidenti) al mese. Per un uso</p>
+<p>personale è normalmente più che sufficiente e il costo resta <strong>0 €</strong>.</p>
+<p>Oltre la quota gratuita le richieste possono essere bloccate finché</p>
+<p>non aggiungi credito prepagato. Quote e prezzi possono cambiare:</p>
+<p>controlla sempre la pagina ufficiale prima di affidarti a questi numeri.</p>
+<h2>2. Chiave Google Places (foto e recensioni soste, facoltativa)</h2>
+<p>Serve solo per vedere <strong>dentro l&#x27;app</strong> foto, descrizioni, voto e</p>
+<p>recensioni di trattorie e parcheggi. Senza chiave l&#x27;app funziona lo</p>
+<p>stesso: toccando una sosta puoi aprire gratis <strong>Google Maps</strong> o, per le</p>
+<p>trattorie, <strong>TripAdvisor</strong>.</p>
+<h3>Ottenere la chiave</h3>
+<p class="step">1. Apri <strong>Google Cloud Console</strong> (<a href="https://console.cloud.google.com">https://console.cloud.google.com</a>) con</p>
+<p>   il tuo account Google.</p>
+<p class="step">2. Crea un nuovo progetto e chiamalo <code>GPS Camion</code>.</p>
+<p class="step">3. Attiva la <strong>fatturazione (billing)</strong> sul progetto: Google la richiede</p>
+<p>   anche per usare la quota gratuita, di solito con una carta. Senza</p>
+<p>   fatturazione attiva la chiave non funziona.</p>
+<p class="step">4. Nel menu vai su <strong>API e servizi → Libreria</strong>, cerca</p>
+<p>   <strong>Places API (New)</strong> e premi <strong>Abilita</strong>. Attenzione: deve essere la</p>
+<p>   versione &quot;New&quot;, non quella vecchia.</p>
+<p class="step">5. Vai su <strong>Google Maps Platform → Chiavi e credenziali</strong> (oppure</p>
+<p>   <strong>API e servizi → Credenziali</strong>) e crea una <strong>chiave API</strong>.</p>
+<p class="step">6. Apri la chiave appena creata e **limitala alla sola Places API</p>
+<p>   (New)** nelle restrizioni API: così, anche se qualcuno la trovasse,</p>
+<p>   non potrebbe usarla per altri servizi Google a tue spese.</p>
+<p class="step">7. Copia la chiave senza condividerla con nessuno.</p>
+<h3>Proteggerti dai costi</h3>
+<p class="step">1. In Google Cloud imposta un <strong>avviso di budget</strong> (Fatturazione →</p>
+<p>   Budget e avvisi), per esempio a 1 €: Google ti avvisa via email se</p>
+<p>   la spesa si avvicina.</p>
+<p class="step">2. Se vuoi, imposta anche un <strong>limite di quota</strong> giornaliero per Places</p>
+<p>   API (New) in API e servizi → Places API (New) → Quote.</p>
+<h3>Inserirla in GPS Camion</h3>
+<p class="step">1. Apri <strong>Impostazioni ⚙️</strong> in GPS Camion.</p>
+<p class="step">2. Incolla la chiave nel campo <strong>Chiave Google Places</strong> e salva.</p>
+<p class="step">3. Calcola un percorso e apri <strong>Soste</strong>: le prime schede si arricchiscono</p>
+<p>   con foto e recensioni Google; le altre quando le apri.</p>
+<h3>Costi e limiti gratuiti</h3>
+<p>Al 30 dicembre 2026 Google prevede una quota gratuita mensile per tipo</p>
+<p>di richiesta: per i dati più ricchi usati dall&#x27;app (recensioni, foto)</p>
+<p>la quota è di <strong>1.000 richieste gratuite al mese</strong> per ciascuna</p>
+<p>categoria, poi si paga a consumo (per esempio circa 25 USD ogni 1.000</p>
+<p>richieste con recensioni e 7 USD ogni 1.000 foto, prezzi di listino</p>
+<p>globali). Per un uso personale normale si resta di solito a <strong>0 €</strong>, ma</p>
+<p>la fatturazione deve essere attiva e oltre quota Google addebita:</p>
+<p>budget alert e limite di quota sono caldamente consigliati. Prezzi e</p>
+<p>quote possono cambiare: verifica su</p>
+<p><a href="https://developers.google.com/maps/billing-and-pricing/pricing">https://developers.google.com/maps/billing-and-pricing/pricing</a></p>
+<h2>3. Installazione e Android Auto</h2>
+<h3>Installare l&#x27;app</h3>
+<p class="step">1. Scarica <code>GPS-Camion-v0.4.apk</code> dall&#x27;ultima Release GitHub.</p>
+<p class="step">2. Aprilo sul telefono. Se Android chiede il permesso di installare da</p>
+<p>   questa origine, concedilo: è normale fuori dal Play Store. Anche</p>
+<p>   Google Play Protect può mostrare un avviso perché l&#x27;app non arriva</p>
+<p>   dal Play Store: scegli <strong>Analizza l&#x27;app</strong> oppure **Installa senza</p>
+<p>   analizzare**.</p>
+<p class="step">3. Al primo avvio della navigazione concedi la <strong>posizione precisa</strong></p>
+<p>   (&quot;Consenti solo mentre l&#x27;app è in uso&quot; va bene).</p>
+<h3>Vederla in Android Auto</h3>
+<p>GPS Camion contiene il supporto Android Auto (categoria navigazione).</p>
+<p>Collega il telefono all&#x27;auto con cavo o wireless e cerca l&#x27;icona</p>
+<p><strong>GPS Camion</strong> tra le app di Android Auto.</p>
+<p><strong>Se non compare, è normale per le app installate da APK:</strong> Google</p>
+<p>mostra in auto solo le app di navigazione installate da fonti fidate</p>
+<p>come il Play Store; l&#x27;opzione &quot;sorgenti sconosciute&quot; di Android Auto</p>
+<p>non vale per questo tipo di app. La via ufficiale sarebbe la</p>
+<p>pubblicazione sul Play Store.</p>
+<p>In alternativa, molti utenti usano <strong>AAEnabler</strong>, un&#x27;app di terze parti</p>
+<p>che rende visibili in Android Auto le app installate manualmente:</p>
+<p class="step">1. Installa AAEnabler <strong>solo da una fonte affidabile</strong> (sito/repository</p>
+<p>   ufficiale del progetto), mai da siti di APK a caso.</p>
+<p class="step">2. Aprila e cerca <strong>GPS Camion</strong> (<code>it.leonardagoro.gpscamion</code>) nella</p>
+<p>   lista: deve indicare che i metadati Android Auto sono rilevati</p>
+<p>   (&quot;Android Auto metadata detected&quot;).</p>
+<p class="step">3. Selezionala e premi il pulsante di installazione/abilitazione</p>
+<p>   (<strong>Install app</strong> / enable) e conferma le richieste di sistema.</p>
+<p class="step">4. Riavvia Android Auto: scollega e ricollega il telefono, oppure</p>
+<p>   riavvia l&#x27;auto/infotainment.</p>
+<p class="step">5. Apri Android Auto e verifica che compaia l&#x27;icona <strong>GPS Camion</strong>;</p>
+<p>   aprila e controlla menu, navigazione, pause e destinazioni.</p>
+<p class="step">6. Dopo ogni aggiornamento di GPS Camion potrebbe servire ripetere</p>
+<p>   l&#x27;abilitazione in AAEnabler, soprattutto se cambia il nome del</p>
+<p>   pacchetto.</p>
+<p><strong>Avvisi onesti su AAEnabler:</strong> è uno strumento non ufficiale, non</p>
+<p>supportato da Google; può smettere di funzionare dopo aggiornamenti di</p>
+<p>Android Auto, del telefono o dell&#x27;auto, e va usato a proprio rischio.</p>
+<p>Non concedere permessi che non capisci e non usarlo per app di cui non</p>
+<p>ti fidi. Le schermate in auto sono semplificate (indicazioni, km,</p>
+<p>arrivo, pause, destinazioni): la mappa completa resta sul telefono.</p>
+<p>Non manipolare il telefono mentre guidi.</p>
+<footer><p><a href="./">Torna alla pagina dell'app</a> · <a href="privacy.html">Privacy</a></p></footer>
+</div></body></html>

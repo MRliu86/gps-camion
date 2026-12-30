@@ -1,0 +1,13 @@
+GPS Camion è il navigatore e pianificatore di viaggi pensato per chi guida un camion.
+
+• Mappa a tutto schermo dopo il calcolo: menu, lente di ricerca e indicazioni in basso
+• Percorso camion con profilo veicolo (dimensioni, peso, assi)
+• Traffico reale colorato e avvisi incidenti, code, lavori e chiusure, anche a voce (chiave gratuita TomTom personale)
+• Navigazione GPS con velocità, km restanti, arrivo e guida residua
+• Pause e riposi Regolamento 561/2006, con luogo di sosta consigliato
+• Pianificazione dalla partenza o a ritroso dall'orario di consegna
+• Soste, parcheggi, distributori e trattorie lungo il percorso
+• Bolla e scontrino tachigrafo da foto, Android Auto, tema chiaro/scuro
+
+Nessuna pubblicità, nessun account: dati e chiavi API restano sul telefono.
+Strumento di supporto: non sostituisce segnaletica, prescrizioni locali e navigatori professionali.

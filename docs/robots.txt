@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mrliu86.github.io/gps-camion/sitemap.xml

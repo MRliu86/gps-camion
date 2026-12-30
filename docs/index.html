@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GPS Camion — Navigatore e pianificatore viaggi per camionisti</title>
+<meta name="description" content="App Android gratuita e open source per camionisti: percorso camion, traffico reale colorato, avvisi incidenti e code, pause e riposi Regolamento 561/2006, soste lungo il percorso e navigazione con voce italiana.">
+<meta property="og:title" content="GPS Camion — Navigatore e pianificatore viaggi per camionisti">
+<meta property="og:description" content="Percorso camion, traffico colorato, avvisi, pause 561/2006 e soste. Gratis, senza pubblicità, senza registrazione.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mrliu86.github.io/gps-camion/">
+<meta property="og:image" content="https://mrliu86.github.io/gps-camion/screenshots/1-traffico.png">
+<link rel="icon" href="icon.png">
+<style>
+:root{--bg:#04101f;--bg2:#0a1f3a;--card:rgba(255,255,255,.06);--line:rgba(255,255,255,.12);--txt:#f2f6fb;--mut:#a9bccd;--amber:#ffb703;--blue:#4cc9f0;--green:#12a150}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(900px 500px at 80% -10%,rgba(76,201,240,.18),transparent 60%),radial-gradient(700px 500px at -10% 20%,rgba(230,57,70,.14),transparent 60%),linear-gradient(180deg,var(--bg),var(--bg2));color:var(--txt);line-height:1.55}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+header{padding:56px 0 30px;text-align:center}
+.icon{width:104px;height:104px;border-radius:24px;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+h1{font-size:clamp(2rem,6vw,3.2rem);margin:18px 0 8px}
+.sub{color:var(--mut);font-size:clamp(1rem,2.6vw,1.25rem);max-width:680px;margin:0 auto}
+.badges{margin:18px 0 4px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.badges span{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:5px 13px;font-size:.85rem;color:var(--mut)}
+.cta{margin:28px 0 10px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;border-radius:16px;padding:15px 26px;font-size:1.05rem}
+.btn-main{background:linear-gradient(135deg,var(--green),#0b7a3c);color:#fff;box-shadow:0 12px 28px rgba(18,161,80,.35)}
+.btn-alt{border:1px solid var(--line);background:var(--card);color:var(--txt)}
+.note{color:var(--mut);font-size:.9rem;max-width:720px;margin:0 auto}
+.shots{display:flex;gap:16px;overflow-x:auto;padding:34px 4px 14px}
+.shots figure{flex:0 0 auto;text-align:center}
+.shots img{width:min(230px,68vw);border-radius:26px;border:1px solid var(--line);box-shadow:0 20px 44px rgba(0,0,0,.5)}
+.shots figcaption{color:var(--mut);font-size:.9rem;margin-top:9px}
+h2{font-size:clamp(1.5rem,4vw,2rem);margin:44px 0 18px;text-align:center}
+.grid,.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card,.step{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
+.card .em{font-size:1.7rem}.card h3,.step h3{margin:8px 0 6px;font-size:1.08rem}
+.card p,.step p{color:var(--mut);font-size:.95rem}
+.step b.n{display:inline-flex;width:32px;height:32px;border-radius:50%;align-items:center;justify-content:center;background:var(--amber);color:#201500;margin-bottom:10px}
+code{background:rgba(255,255,255,.09);padding:2px 7px;border-radius:7px;font-size:.85em;word-break:break-all}
+a{color:var(--blue)}
+footer{margin:56px 0 0;padding:28px 0 44px;border-top:1px solid var(--line);color:var(--mut);font-size:.9rem;text-align:center}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"GPS Camion","operatingSystem":"Android","applicationCategory":"TravelApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"description":"Navigatore e pianificatore viaggi per camionisti: percorso camion, traffico reale, pause 561/2006 e soste.","url":"https://mrliu86.github.io/gps-camion/","downloadUrl":"https://github.com/MRliu86/gps-camion/releases/latest","author":{"@type":"Person","name":"Formato Leonardagoro"}}
+</script>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <img class="icon" src="icon.png" alt="Icona GPS Camion">
+  <h1>🚛 GPS Camion</h1>
+  <p class="sub">Il navigatore e pianificatore di viaggi <strong>pensato per chi guida un camion</strong>: percorso, traffico reale, pause e riposi in regola, soste lungo la strada. Creato da un camionista, per i camionisti.</p>
+  <div class="badges"><span>✅ Gratis</span><span>🚫 Nessuna pubblicità</span><span>🔓 Open source</span><span>👤 Nessuna registrazione</span><span>📍 Dati sul tuo telefono</span></div>
+  <div class="cta">
+    <a class="btn btn-main" href="https://github.com/MRliu86/gps-camion/releases/latest">⬇️ Scarica l'app (Android)</a>
+    <a class="btn btn-alt" href="guida.html">📖 Guida passo-passo</a>
+    <a class="btn btn-alt" href="https://github.com/MRliu86/gps-camion">Codice sorgente su GitHub</a>
+  </div>
+  <p class="note">Scarica il file <strong>.apk</strong> dell'ultima versione e installalo: Android potrebbe chiederti di consentire l'installazione da questa origine.</p>
+</header>
+<section class="shots" aria-label="Screenshot dell'app">
+  <figure><img src="screenshots/1-traffico.png" alt="Mappa con traffico colorato"><figcaption>Traffico reale colorato</figcaption></figure>
+  <figure><img src="screenshots/2-percorso-avvisi.png" alt="Percorso con avviso lavori"><figcaption>Percorso e avvisi sul tragitto</figcaption></figure>
+  <figure><img src="screenshots/3-dettaglio-traffico.png" alt="Dettaglio del traffico in città"><figcaption>Code e lavori sulla mappa</figcaption></figure>
+</section>
+<h2>Cosa trovi dentro</h2>
+<div class="grid">
+  <div class="card"><div class="em">🚦</div><h3>Traffico reale colorato</h3><p>Strade verdi, gialle e rosse come sui navigatori professionali, con avvisi per incidenti, code, lavori e chiusure: distanza, ritardo e annuncio a voce. Serve la tua chiave gratuita TomTom.</p></div>
+  <div class="card"><div class="em">🗺️</div><h3>Percorso per camion</h3><p>Profilo veicolo con dimensioni, peso e assi. Mappa a tutto schermo dopo il calcolo: solo menu, lente di ricerca e indicazioni in basso, in stile Google Maps.</p></div>
+  <div class="card"><div class="em">⏱️</div><h3>Pause e riposi in regola</h3><p>Calcolo secondo il Regolamento 561/2006: quando fermarti, dove fermarti e a che ora partire per arrivare in tempo allo scarico, anche calcolando a ritroso dall'orario di consegna.</p></div>
+  <div class="card"><div class="em">🅿️</div><h3>Soste lungo il percorso</h3><p>Aree di sosta, parcheggi, distributori e trattorie con servizi noti come docce e sorveglianza, e pulsante per raggiungere il luogo scelto.</p></div>
+  <div class="card"><div class="em">🔊</div><h3>Voce italiana</h3><p>Indicazioni vocali, avvisi traffico e promemoria pausa, con GPS, velocità, km restanti e orario di arrivo sempre sott'occhio.</p></div>
+  <div class="card"><div class="em">🧾</div><h3>Bolla e tachigrafo da foto</h3><p>Leggi bolla di consegna e scontrino del tachigrafo con la fotocamera e controlla guida residua e prossima pausa.</p></div>
+  <div class="card"><div class="em">🚗</div><h3>Android Auto</h3><p>Schermate semplificate sul display dell'auto: navigazione, pause e destinazioni preferite. Se installata da APK non compare in auto, nella <a href="guida.html">guida</a> trovi la procedura con AAEnabler e i suoi limiti.</p></div>
+  <div class="card"><div class="em">🌙</div><h3>Chiara o scura, come vuoi</h3><p>Tema chiaro/scuro, carattere e dimensione del testo regolabili, preferiti, Casa e Lavoro salvati sul telefono.</p></div>
+</div>
+<h2>Come installarla</h2>
+<div class="steps">
+  <div class="step"><b class="n">1</b><h3>Scarica l'APK</h3><p>Tocca il pulsante di download qui sopra e scarica il file <code>.apk</code> dell'ultima versione.</p></div>
+  <div class="step"><b class="n">2</b><h3>Installa</h3><p>Apri il file scaricato. Se Android lo chiede, consenti l'installazione da questa origine: è normale per le app fuori dal Play Store.</p></div>
+  <div class="step"><b class="n">3</b><h3>Attiva il traffico</h3><p>Per percorso camion e traffico crea la tua chiave gratuita su <code>my.tomtom.com</code> e incollala in Impostazioni: resta salvata solo sul tuo telefono.</p></div>
+</div>
+<footer>
+  <p>GPS Camion è uno strumento di supporto e <strong>non sostituisce la segnaletica stradale, le prescrizioni locali e un navigatore professionale</strong>. Verifica sempre divieti, altezze, pesi e chiusure.</p>
+  <p style="margin-top:12px">Creata da <strong>Formato Leonardagoro</strong> · Licenza MIT · <a href="privacy.html">Privacy</a> · <a href="https://github.com/MRliu86/gps-camion/issues">Segnala un problema o proponi un'idea</a></p>
+</footer>
+</div>
+</body>
+</html>

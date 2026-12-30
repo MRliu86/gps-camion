@@ -65,3 +65,9 @@ Non esiste un contatore installazioni per APK fuori dal Play Store. Mostriamo i 
 Dati e chiavi API restano sul telefono. Per percorso camion e traffico serve la tua chiave gratuita TomTom; Google Places è opzionale per foto/recensioni soste. Non sostituisce segnaletica, divieti e navigatore professionale: verifica sempre il percorso.
 
 Creata da **Leonardagoro Formato**. Licenza MIT.
+
+## Aggiornamenti con Obtainium
+
+1. Installa [Obtainium](https://github.com/ImranR98/Obtainium/releases).
+2. Tocca **Aggiungi app** e incolla l'URL di questo repository: `https://github.com/MRliu86/gps-camion`
+3. Conferma: Obtainium rileverà le nuove release GitHub e ti proporrà l'aggiornamento dell'APK.

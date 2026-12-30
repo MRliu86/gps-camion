@@ -66,7 +66,7 @@ API**. Non condividere mai la chiave con nessuno.
 
 ## Installazione
 
-1. Scarica `GPS-Camion-v0.4.apk` dall'ultima
+1. Scarica `GPS-Camion-v0.5.apk` dall'ultima
    [Release](https://github.com/MRliu86/gps-camion/releases/latest).
 2. Aprilo sul telefono e consenti l'installazione da questa origine se
    Android lo chiede: è normale per le app fuori dal Play Store.

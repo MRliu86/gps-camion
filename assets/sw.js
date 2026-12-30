@@ -1,4 +1,4 @@
-const CACHE = "gps-camion-v0.4";
+const CACHE = "gps-camion-v0.5";
 const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./paypal-qr.png",
   "./leaflet/leaflet.css", "./leaflet/leaflet.js",
   "./leaflet/images/layers.png", "./leaflet/images/layers-2x.png",

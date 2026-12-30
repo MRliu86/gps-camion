@@ -9,7 +9,7 @@ set -e
 ROOT="$(cd "$(dirname "$0")" && pwd)"
 BT="${ANDROID_SDK:?Imposta ANDROID_SDK}/build-tools/${BUILD_TOOLS:-35.0.0}"
 AJ="$ANDROID_SDK/platforms/android-34/android.jar"
-OUT="${OUT:-$ROOT/GPS-Camion-v0.4.apk}"
+OUT="${OUT:-$ROOT/GPS-Camion-v0.5.apk}"
 : "${KEYSTORE:?Imposta KEYSTORE con il percorso del tuo keystore}"
 : "${KEYSTORE_PASS:?Imposta KEYSTORE_PASS}"
 : "${KEY_ALIAS:?Imposta KEY_ALIAS}"
@@ -32,7 +32,7 @@ for dir in "$ROOT"/build/aars/*; do
 done
 "$BT/aapt2" link -o "$ROOT/build/unsigned.apk" -I "$AJ" --manifest "$ROOT/AndroidManifest.xml" \
   $RES_ZIPS -A "$ROOT/assets" --java "$ROOT/build/gen" --extra-packages "$EXTRA_PACKAGES" \
-  --min-sdk-version 24 --target-sdk-version 34 --version-code 4 --version-name 0.4
+  --min-sdk-version 24 --target-sdk-version 34 --version-code 5 --version-name 0.5
 CP="$AJ"; DEX_INPUTS=""
 for dir in "$ROOT"/build/aars/*; do
   if [ -f "$dir/classes.jar" ]; then CP="$CP:$dir/classes.jar"; DEX_INPUTS="$DEX_INPUTS $dir/classes.jar"; fi

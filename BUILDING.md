@@ -26,7 +26,7 @@ read -s KEY_PASS; export KEY_PASS
 ./build.sh
 ```
 
-Lo script produce `GPS-Camion-v0.4.apk` firmato con la tua chiave.
+Lo script produce `GPS-Camion-v0.5.apk` firmato con la tua chiave.
 Un APK firmato con una chiave diversa non si installa sopra le release
 ufficiali: disinstalla prima la versione precedente (perderai i dati
 locali) oppure usa la stessa chiave delle release.

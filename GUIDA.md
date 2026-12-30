@@ -112,7 +112,7 @@ https://developers.google.com/maps/billing-and-pricing/pricing
 
 ### Installare l'app
 
-1. Scarica `GPS-Camion-v0.4.apk` dall'ultima Release GitHub.
+1. Scarica `GPS-Camion-v0.5.apk` dall'ultima Release GitHub.
 2. Aprilo sul telefono. Se Android chiede il permesso di installare da
    questa origine, concedilo: è normale fuori dal Play Store. Anche
    Google Play Protect può mostrare un avviso perché l'app non arriva

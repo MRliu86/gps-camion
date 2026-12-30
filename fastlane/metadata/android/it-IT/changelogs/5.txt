@@ -1,0 +1,1 @@
+La voce non dice più il nome dell'autore: usa solo il nome inserito nel Profilo, nessun nome se vuoto.

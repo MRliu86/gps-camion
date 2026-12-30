@@ -376,7 +376,7 @@ splash.addEventListener("click",hide);setTimeout(hide,2050);})();</script>
 <div class="card"><h2>👤 Profilo</h2>
 <div class="row" style="align-items:center"><img class="avatar" id="profilePhoto" alt="Foto profilo">
 <div><b id="profileNameOut" style="font-size:22px">Autista</b><p class="mut">Profilo locale, senza account obbligatorio.</p></div></div>
-<label>Nome</label><input id="profileName" placeholder="Leonardagoro">
+<label>Nome</label><input id="profileName" placeholder="Il tuo nome">
 <label>Foto profilo</label><input type="file" id="profileFile" accept="image/*">
 <label>Casa</label><input id="homeAddr"><label>Lavoro</label><input id="workAddr">
 <button class="alt" id="saveProfile">Salva profilo</button></div>
@@ -443,7 +443,7 @@ splash.addEventListener("click",hide);setTimeout(hide,2050);})();</script>
 <div class="card"><h2>⭐ Crediti</h2>
 <p><b>GPS Camion</b> è stato ideato e realizzato da <b>Leonardagoro Formato</b>.</p>
 <p class="mut">Navigatore e pianificazione viaggi per autisti: percorso, pause e riposi, tachigrafo, soste, bolla e ingressi affidabili.</p>
-<p class="mut"><b>Versione 0.4</b></p>
+<p class="mut"><b>Versione 0.5</b></p>
 <button class="green" id="donateBtn">☕ Vuoi offrire un caffè?</button>
 <p class="mut">Donazione libera tramite PayPal, solo se ti va. Grazie! 😇</p>
 </div>
@@ -1171,6 +1171,7 @@ const voices=speechSynthesis.getVoices?speechSynthesis.getVoices():[];
 const it=voices.filter(v=>/^it([-_]|$)/i.test(v.lang||""));
 const female=it.find(v=>/female|femminile|donna|woman|alice|elsa|federica|giulia|paola|silvia/i.test(v.name||""));
 u.voice=female||it[0]||null;speechSynthesis.cancel();speechSynthesis.speak(u);return true;}catch(e){return false;}}
+function voiceNameSuffix(){try{const n=String((profile&&profile.name)||"").trim().replace(/[<>"']/g,"").slice(0,40);return n?", "+n:"";}catch(e){return "";}}
 function speak(t,force){const text=cleanSpeech(t);if(!prefs.voice||!text)return;
 if(!force&&text===lastInstr)return;lastInstr=text;
 const rate=parseFloat(prefs.voiceRate)||0.97,pitch=parseFloat(prefs.voicePitch)||1.08;
@@ -1212,7 +1213,7 @@ const driveLeft=Math.max(0,270-since);
 $("hudDrive").textContent=fmtDur(driveLeft);
 if(navActive){
 if(driveLeft<=0&&!pauseWarn0){pauseWarn0=true;pauseWarn30=true;
-speak("Attenzione, Leonardagoro: è ora della pausa di quarantacinque minuti. Fermati appena trovi un'area sicura.",true);}
+speak("Attenzione"+voiceNameSuffix()+": è ora della pausa di quarantacinque minuti. Fermati appena trovi un'area sicura.",true);}
 else if(driveLeft<=30&&!pauseWarn30){pauseWarn30=true;
 speak("Tra circa trenta minuti dovrai fare la pausa. Comincia a cercare un'area sosta sicura.",true);}}
 let next="Continua sul percorso",nextStep=null,nextDistKm=null;
@@ -1229,7 +1230,7 @@ publishCarState({navigating:true,next:remain<0.15?"Destinazione raggiunta":next,
 nextDistM:nextDistKm==null?remain*1000:nextDistKm*1000,remainKm:remain,
 remainMin:remain/avg*60,etaMs:Date.now()+remain/avg*3600000,driveLeftMin:driveLeft,
 lat:pos.lat,lon:pos.lon},false);
-if(remain<0.15){if(!arrivalSpoken){arrivalSpoken=true;speak("Destinazione raggiunta. Ben arrivato, Leonardagoro.",true);
+if(remain<0.15){if(!arrivalSpoken){arrivalSpoken=true;speak("Destinazione raggiunta. Ben arrivato"+voiceNameSuffix()+".",true);
 try{if(window.AndroidBridge&&AndroidBridge.setNavigationActive)AndroidBridge.setNavigationActive(false);}catch(e){}}}
 else if(nextStep&&nextDistKm!=null){const key=(nextStep.offsetM==null?nextStep.text:nextStep.offsetM)+"|"+nextStep.text;
 const thresholds=[2,0.5,0.2,0.05];let crossed=null;
@@ -1498,7 +1499,7 @@ prefs[key]=$(id).value;store.set("prefs",prefs);});});
 $("testVoiceBtn").onclick=()=>{prefs.voice=true;prefs.voiceRate=$("voiceRateSel").value;
 prefs.voicePitch=$("voicePitchSel").value;store.set("prefs",prefs);
 $("voiceSel").checked=true;$("voiceBtn").textContent="🔊";updateVoiceStatus();
-speak("Ciao Leonardagoro, sono la voce di GPS Camion. Tra trecento metri, svolta a destra e guida con calma.",true);};
+speak("Ciao"+voiceNameSuffix()+", sono la voce di GPS Camion. Tra trecento metri, svolta a destra e guida con calma.",true);};
 $("savePrefs").onclick=()=>{prefs={theme:$("themeSel").value,unit:$("unitSel").value,
 voice:$("voiceSel").checked,voiceRate:$("voiceRateSel").value,voicePitch:$("voicePitchSel").value,
 sat:$("satSel").checked,font:$("fontSel").value,

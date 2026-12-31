@@ -12,7 +12,20 @@
 [![Ultima release](https://img.shields.io/github/v/release/MRliu86/gps-camion?style=flat-square&label=Release&color=1c2736)](https://github.com/MRliu86/gps-camion/releases/latest)
 [![Licenza](https://img.shields.io/github/license/MRliu86/gps-camion?style=flat-square&label=Licenza)](LICENSE)
 
-### [↓ Scarica l'ultima release](https://github.com/MRliu86/gps-camion/releases/latest) · [Sito](https://mrliu86.github.io/gps-camion/) · [Privacy](https://mrliu86.github.io/gps-camion/privacy.html)
+### [↓ Scarica l'ultima release](https://github.com/MRliu86/gps-camion/releases/latest) · [Sito](https://gps-camion.pages.dev/) · [Privacy](https://gps-camion.pages.dev/privacy.html)
+
+**Navigatore Android gratuito per camionisti: percorso con profilo veicolo, traffico colorato e avvisi, pause e riposi 561/2006, soste consigliate e Android Auto.**
+
+[Sito ufficiale](https://gps-camion.pages.dev/) · [Scarica APK](https://github.com/MRliu86/gps-camion/releases/latest) · [itch.io](https://leonardagoro.itch.io/gps-camion) · [Privacy](https://gps-camion.pages.dev/privacy.html)
+
+### Aggiornamenti con Obtainium
+
+- [Aggiungi a Obtainium](obtainium://app/%7B%22id%22%3A%22it.leonardagoro.gpscamion%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FMRliu86%2Fgps-camion%22%2C%22author%22%3A%22MRliu86%22%2C%22name%22%3A%22GPS%20Camion%22%2C%22preferredApkIndex%22%3A0%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%20%5C%22%5EGPS-Camion-v%5B0-9.%5D%2B%5C%5C%5C%5C.apk%24%5C%22%7D%22%7D)
+
+### Altre app gratuite
+
+- [Quiz CQC Merci](https://quiz-cqc-merci.pages.dev/)
+- [Quiz Patenti e CQC](https://quiz-patenti-e-cqc.pages.dev/)
 
 <p><img src="docs/screenshots/1-traffico.png" width="180" alt="Traffico colorato"> <img src="docs/screenshots/2-percorso-avvisi.png" width="180" alt="Percorso e avvisi"> <img src="docs/screenshots/3-dettaglio-traffico.png" width="180" alt="Dettaglio traffico"></p>
 
@@ -37,10 +50,10 @@
 
 Altri canali:
 
-- [Repository Droid-ify](https://mrliu86.github.io/gps-camion/fdroid/repo)
-- [Guida TomTom/Google/Android Auto](https://mrliu86.github.io/gps-camion/guida.html)
+- [Repository Droid-ify](https://gps-camion.pages.dev/fdroid/repo)
+- [Guida TomTom/Google/Android Auto](https://gps-camion.pages.dev/guida.html)
 
-Guide passo-passo per chiave TomTom, API Google Places e Android Auto: [GUIDA.md](GUIDA.md) oppure [guida sul sito](https://mrliu86.github.io/gps-camion/guida.html). In Droid-ify aggiungi `https://mrliu86.github.io/gps-camion/fdroid/repo`.
+Guide passo-passo per chiave TomTom, API Google Places e Android Auto: [GUIDA.md](GUIDA.md) oppure [guida sul sito](https://gps-camion.pages.dev/guida.html). In Droid-ify aggiungi `https://gps-camion.pages.dev/fdroid/repo`.
 
 ## FAQ
 
@@ -65,9 +78,3 @@ Non esiste un contatore installazioni per APK fuori dal Play Store. Mostriamo i 
 Dati e chiavi API restano sul telefono. Per percorso camion e traffico serve la tua chiave gratuita TomTom; Google Places è opzionale per foto/recensioni soste. Non sostituisce segnaletica, divieti e navigatore professionale: verifica sempre il percorso.
 
 Creata da **Leonardagoro Formato**. Licenza MIT.
-
-## Aggiornamenti con Obtainium
-
-1. Installa [Obtainium](https://github.com/ImranR98/Obtainium/releases).
-2. Tocca **Aggiungi app** e incolla l'URL di questo repository: `https://github.com/MRliu86/gps-camion`
-3. Conferma: Obtainium rileverà le nuove release GitHub e ti proporrà l'aggiornamento dell'APK.
